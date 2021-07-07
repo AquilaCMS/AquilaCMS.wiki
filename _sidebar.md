@@ -1,6 +1,6 @@
 # [![Aquila](../../pics/logo2.png)](https://www.aquila-cms.com/)
 
-* [Presentation](/Other/presentation.md)
+* [Presentation](/presentation.md)
 
 * [Introdution](/Other/Introduction.md)
 
