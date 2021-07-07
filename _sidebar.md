@@ -2,7 +2,7 @@
 
 * [Presentation](https://github.com/AquilaCMS/AquilaCMS/wiki/presentation.md)
 
-* [Introdution](/Other/Introduction.md)
+* [Introdution](/Other/Introduction)
 
 * Installation
   * [Installation](/Other/installation/installation.md)
