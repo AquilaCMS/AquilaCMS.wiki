@@ -75,7 +75,7 @@ en : {
         {
             description : 'Choose an attribut',
             props       : 'ns-attribut',
-            type        : 'list'
+            type        : 'list',
             attributs   : [
                 {
                     description : 'Description of your first attribut',
