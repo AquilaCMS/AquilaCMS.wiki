@@ -21,36 +21,36 @@
 * Creating
   * Creating Themes
     * [Creating Themes](./Themes)
-    * [Generate demo data](./Themes_newDemoData)
+    * [Generate demo data](./Themes-newDemoData)
 
 * Images
   * [Creating image](./createImage#top)
 
 * Plugin Creation
-  * [Plugin files](./Plugin_Files#top)
-  * [Creating Plugin](./Plugin_Base#top)
-  * [Translations](./Plugin_translations#top)
-  * [Useful things](./Plugin_useful#top)
-  * [Create a Modal](./Plugin_Modal#top)
-  * [Create a ShortCode](./Plugin_ShortCode#top)
-  * [Save data](./Plugin_Save#top)
-  * [Create a mailType](./Plugin_MailType#top)
-  * [Create a cron](./Plugin_cron#top)
+  * [Plugin files](./Plugin-Files#top)
+  * [Creating Plugin](./Plugin-Base#top)
+  * [Translations](./Plugin-translations#top)
+  * [Useful things](./Plugin-useful#top)
+  * [Create a Modal](./Plugin-Modal#top)
+  * [Create a ShortCode](./Plugin-ShortCode#top)
+  * [Save data](./Plugin-Save#top)
+  * [Create a mailType](./Plugin-MailType#top)
+  * [Create a cron](./Plugin-cron#top)
 
 * Hook
   * Admin Hook
-    * [Use Hook](./use_hook#top)
-    * [Create Hook](./create_admin_hook#top)
-    * [Available Hook](./available_hook#top)
+    * [Use Hook](./use-hook#top)
+    * [Create Hook](./create-admin-hook#top)
+    * [Available Hook](./available-hook#top)
   * Front Hook
-    * [Creating FrontEnd Hook](./available_front_hook#top)
-    * [Available FrontEnd Hook](./create_front_hook#top)
+    * [Creating FrontEnd Hook](./available-front-hook#top)
+    * [Available FrontEnd Hook](./create-front-hook#top)
   * Event and Hooks
-    * [Event and Hooks](./event_hook#top)
+    * [Event and Hooks](./event-hook#top)
 
 * Updating
   * [Updating Aquila](./UpdatingAquila#top)
 
 * Testing
   * [Use Cypress](./cypress#top)
-  * [Unit tests](./unit_tests#top)
+  * [Unit tests](./unit-tests#top)

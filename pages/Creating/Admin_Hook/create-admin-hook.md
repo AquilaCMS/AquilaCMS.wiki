@@ -25,6 +25,7 @@ We have added the service, now we need to :
 
 - add some code in the controller of the page we want to change
 - the HTML code of the page
+
 ### I.2 Setting up the injection in the controller of the page
 
 Now we go to the `controller` of the page to inject the decorator.
