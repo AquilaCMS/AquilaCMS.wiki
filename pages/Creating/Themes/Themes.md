@@ -59,6 +59,13 @@ class PageTest extends React.Component {
         window.location.pathname = `${await getLangPrefix(lang)}/test`;
     }
 
+    // Uncomment this lines for restrict access to authenticated user
+    // static getInitialProps = async function (ctx) {        
+    //     return {
+    //         userRequired : { url: '/login', route: 'auth' }
+    //     };
+    // };
+    
     render() {
         const {
             oCmsHeader, oCmsFooter
