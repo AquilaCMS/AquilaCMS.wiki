@@ -27,7 +27,7 @@ if(result.count === 0) {
 
 > Legend :
 >
-> - `translate` property can include any lang code that you need, each lang code has a `{name: 'xxxxx'}` where `xxxxx` is the translated name coresponding to the translation code
+> - `translate` property can include any lang code that you need, each lang code has a `{name: 'xxxxx'}` where `xxxxx` is the translated name corresponding to the translation code
 
 ### I.2. Restrict page
 
