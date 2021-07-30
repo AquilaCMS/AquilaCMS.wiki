@@ -5,12 +5,12 @@
 # I. Bonus : Add a modal
 
 A modal is a pop up made by BootStrap, if you don't want to add it, just go to `IV.`
-To use it, we need to add `$modal` in the parameters of the last controller we have made
+To use it, add `$modal` in the parameters of the last controller you made
 
 ## I.1. Modal Controller
 
 To create a modal controller, just add a function to activate it (e.g with a `ng-click` or `ng-change`)
-In this function, you will had this code :
+In this function, you will have this code :
 
 ```javascript
 var modalInstance = $modal.open({
@@ -36,7 +36,7 @@ var modalInstance = $modal.open({
 > - note the `controller` which is the name of the controller for the html
 > - we will talk later about the `resolve`
 
-Now we can create the controller below, like this :
+Now you can create the controller below, like this :
 
 ```javascript
 BaseControllers.controller('modalPopUpControl', [
@@ -100,8 +100,8 @@ $scope.close = function ($event) {
 
 ## I.3. Linking the modal to the scope
 
-You have now a modal, and a controller with. But if you want informations of the page in the modal, you need to access to the scope of the page.
-To do that, we use `resolve`, in the declaration of the modal.
+You now have a modal and a controller. But if you want the page's information in the modal, you need to access the scope of the page.
+To do that, use `resolve` in the declaration of the modal.
 
 ```javascript
  resolve: {
@@ -110,8 +110,8 @@ To do that, we use `resolve`, in the declaration of the modal.
 }
 ```
 
-Now in the controller of the modal, the parameters you put in the controller are use by the `resolve`.
-We just need to assignate the `$scope` of the modal to the scope we `resolve`.
+Now in the controller of the modal, the parameters you put in the controller are used by the `resolve`.
+Just assign the `$scope` of the modal to the scope you `resolve`.
 
 ```javascript
 //here are the code of others controller

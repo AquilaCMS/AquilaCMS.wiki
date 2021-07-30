@@ -2,18 +2,18 @@
 
 # Generate demo datas
 
-After created you theme, you may want to generate demo data !
+After creating your theme, you may want to generate demo data.
 
-This can be very useful for new users who wants to use your theme and have some demo datas.
+This can be very useful for new users who want to use your theme and have some demo data.
 
-Don't worry Aquila has already created functions to support that:
+Don't worry, Aquila has already created functions to support that:
 
-- a first function is used to generate demoe datas : you just need to access to do a `GET` in `/api/createModelData` (with `admin jwt`)
-- a other function is used to implements demo datas from the demoDatas folders to Aquila (this function is already integrated in the backoffice in the tab `Design` > `Themes` > `Theme data`, here the user can choose wich data he wants to import)
+- a first function is used to generate demo data : to access it, just send a `GET` request to `/api/createModelData` (with `admin jwt`)
+- a second function is used to implement demo data from the demoDatas folders to Aquila (this function is already integrated in the backoffice in the tab `Design` > `Themes` > `Theme data`, here the user can choose which data he wants to import)
 
 ## Export demo datas
 
-Here is a small function to place in the backoffice 's console to use the API function (`/api/createModelData`) and generate demo data :
+Here is a small function to place in the backoffice's console to use the API function (`/api/createModelData`) and generate demo data :
 
 ```javascript
 fetch(`${window.location.origin}/api/createModelData`, {
@@ -41,13 +41,13 @@ fetch(`${window.location.origin}/api/createModelData`, {
 > > - press `Enter`
 > > - wait for the `OK`
 
-If the function succeed, demo data will be accessible in `themes/THEME_NAME/demoDatas/`.
+If the function succeeds, demo data will be accessible in `themes/THEME_NAME/demoDatas/`.
 
-> ⚠️ This function export ALL datas of the database and copy all data in the `/uploads` folder !
+> ⚠️ This function exports ALL data out of the database and copies all data in the `/uploads` folder !
 >
-> We suggest you to check and verify files before giving them to the final user (maybe some files or datas aren't very useful or coherent for the final user)
+> We higly recommend you check and verify files before giving them to the final user (maybe some data or files aren't very useful or coherent for the final user)
 
-## Import demo datas
+## Import demo data
 
 As we said, a function is already implented in Aquila.
 

@@ -27,7 +27,7 @@ g++ gcc libgcc libstdc++ linux-headers make python libtool automake autoconf nas
 
 > ### ⚠️Warning : there is not MongoDB in AquilaCMS image
 >
-> See the file [MongoDB connection](https://doc.aquila-cms.com/#/Other/installation/mongodb-connection) for more informations
+> See the file [MongoDB connection](https://doc.aquila-cms.com/#/Other/installation/mongodb-connection) for more information
 
 You can download the source code from GitHub and run the following command-line (not 'Windows cmd') to launch the installer.
 
@@ -56,8 +56,8 @@ At the first launch, there is an installation page. It allows you to create an `
 
 You can edit this file manually, an example of the different possible properties is in the `config/env.example.json` file.
 
-You can also found all the properties in the [documentation](https://doc.aquila-cms.com/#/Get_started/Configuration)
+You can also find all of the properties in the [documentation](https://doc.aquila-cms.com/#/Get_started/Configuration)
 
-### Have the installation page again
+### Go back to the installation page
 
-If you want to have the installation page again, you can remove the `env.json` file in the **`config/`** folder.
+If you want to go back to the installation page, you can remove the `env.json` file in the **`config/`** folder.

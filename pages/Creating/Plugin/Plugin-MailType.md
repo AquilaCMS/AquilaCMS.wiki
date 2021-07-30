@@ -5,7 +5,7 @@
 # I. Bonus : Create a mailType
 
 In Aquila's back office, you can create mails and assign them a mailType. This is what we will create here.
-To add this mailType, we need to edit two files.
+To add this mailType, you need to edit two files.
 
 Firstly, go to `info.json` and add a line in `info` object :
 

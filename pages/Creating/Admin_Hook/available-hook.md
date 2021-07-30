@@ -2,17 +2,17 @@
 
 ## I. Available Admin Hooks
 
-To search quilky an hook, just search, with your IDE, in `AquilaCMS/backoffice/` :
+To quickly search for a hook, just search for the following expression within your IDE, in `AquilaCMS/backoffice/` :
 
 ```javascript
 return [];
 ```
 
-> In most of the case, the result in an Hook
+> In most cases, the result is a hook
 
 ## II. Available Admin Hooks (backoffice)
 
-Here are some results :
+Here are some of the results :
 
 - `Aquila-CMS/backoffice/app/attribute/attribute.services.js`
 

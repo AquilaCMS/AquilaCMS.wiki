@@ -2,11 +2,11 @@
 
 # How to add a cron to Aquila
 
-You may want to add a cron to Aquila ! And we can do it !
+You may want to add a cron to Aquila, and we can do it !
 
-## I. modify `info.json`
+## I. Modify `info.json`
 
-You need to add the `cronNames` attributes
+You need to add the `cronNames` attribute
 
 ```json
 {
@@ -61,10 +61,10 @@ module.exports = async function (resolve, reject, server, app, passport) {
 
 > Legend :
 >
-> - rember to use `try` `catch`
+> - remember to use `try` `catch`
 > - `setJob` parameters are `(_id, name, repeatInterval, api, comment = '', method = 'service', flag = 'user', lastExecutionResult = '', fromServer = false, params = '')`
 > - link to a function looks like that : `/modules/NAME_OF_YOUR_MODULE/services/YOUR_SERVICE_NAME/YOUR_FUNCTION`
 
 ## III. Common error
 
-If your function defined at `/modules/NAME_OF_YOUR_MODULE/services/YOUR_SERVICE_NAME/YOUR_FUNCTION` have parameters, you have to manage them
+If your function defined at `/modules/NAME_OF_YOUR_MODULE/services/YOUR_SERVICE_NAME/YOUR_FUNCTION` has parameters, you have to manage them

@@ -4,7 +4,7 @@
 
 Translations are very useful to increases the popularity of your plugin.
 
-First of all, we need to indicate if we use translations. To do that, we edit the `info.json` file of the plugin :
+First of all, you need to indicate if you are using translations. To do that, edit the `info.json` file of the plugin :
 
 ```json
 {
@@ -23,7 +23,7 @@ First of all, we need to indicate if we use translations. To do that, we edit th
 
 # I.A. Back translations
 
-First you need to set in the `infos.json` the parameters `loadTranslationBack` to `true` :
+First, set the parameter `loadTranslationBack` to `true` in `infos.json` :
 
 ```json
 {
@@ -34,7 +34,7 @@ First you need to set in the `infos.json` the parameters `loadTranslationBack` t
 }
 ```
 
-Then you need to creates translations in specials directories :
+Then, you need to create translations in special directories :
 
 ```text
 /base-plugin-aquila
@@ -52,11 +52,11 @@ Then you need to creates translations in specials directories :
 > - Note the name of the directory `back`
 > - The folder `fr` is for the french language
 > - The folder `en` is for the english language
-> - Note that you can add more language, you just need the correct code
+> - Note that you can add more languages, you just need the correct code
 
-**At the installation, thses files will be copied in `backoffice/assets/translations/modules/MODULE_NAME/`**
+**During the installation, these files will be copied in `backoffice/assets/translations/modules/MODULE_NAME/`**
 
-In `.json` files you created you need to add the transaltions like this :
+In these `.json` files you created, you need to add the translations like this :
 
 > `/en/base-plugin-aquila.json` :
 
@@ -82,14 +82,14 @@ In `.json` files you created you need to add the transaltions like this :
 }
 ```
 
-Finally, you just have to put a new tag in your HTML code with the translation , examples :
+Finally, you just have to put a new tag in your HTML code with the translation, examples :
 
 ```HTML
 <label translate>base-plugin-aquila.configPage.thingToTranslate</label>
 <label translate>base-plugin-aquila.oneTranlation</label>
 ```
 
-This will be changed in the backoffice by :
+In the backoffice, this will be replaced by :
 
 > With the `fr` lang :
 
@@ -109,7 +109,7 @@ This will be changed in the backoffice by :
 
 # I.B. Front translations
 
-First you need to set in the `infos.json` the parameters `loadTranslationFront` to `true` :
+First, set the parameter `loadTranslationFront` to `true` in `infos.json`:
 
 ```json
 {
@@ -120,7 +120,7 @@ First you need to set in the `infos.json` the parameters `loadTranslationFront` 
 }
 ```
 
-Then you need to creates translations in specials directories :
+Then, you need to create translations in specific directories :
 
 ```text
 /base-plugin-aquila
@@ -138,11 +138,11 @@ Then you need to creates translations in specials directories :
 > - Note the name of the directory `front`
 > - The folder `fr` is for the french language
 > - The folder `en` is for the english language
-> - Note that you can add more language, you just need the correct code
+> - Note that you can add more languages, you just need the correct code
 
 **At the installation, thses files will be copied in `themes/CORRECT_THEME/assets/CODE_LANG/modules/MODULE_NAME/`**
 
-In `.json` files you created you need to add the transaltions like this :
+In those `.json` files you created, add the translations like this :
 
 > `/en/base-plugin-aquila.json` :
 
@@ -168,7 +168,7 @@ In `.json` files you created you need to add the transaltions like this :
 }
 ```
 
-Finally, you just have to put a new tag in your HTML code with the translation , examples :
+Finally, just put a new tag in your HTML code with the translation, examples :
 
 ```javascript
 const { t } = this.props;

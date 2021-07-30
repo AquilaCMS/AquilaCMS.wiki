@@ -6,7 +6,7 @@
 
 # Save data
 
-If your plugin needs to save data, you have mutliple choice :
+If your plugin needs to save data, you have multiple choices :
 
 - Add a Schema to Mongo
 - Save data in a file
@@ -14,9 +14,9 @@ If your plugin needs to save data, you have mutliple choice :
 
 ## Save data in `config`
 
-To save data into the `config`, you can use predefined function already created in AquilaCMS :
+To save data into the `config`, you can use predefined functions already created in AquilaCMS :
 
-Here is an code example :
+Here is a code example :
 
 ```javascript
 const { getConfig, setConfig } = require('../../../services/modules');
@@ -43,7 +43,7 @@ module.exports = {
 > Legend :
 >
 > - Note that these two functions are `async`
-> - Note that `setConfig()` return the actual configuration
+> - Note that `setConfig()` returns the actual configuration
 
 ## Save from the front
 
@@ -66,9 +66,9 @@ It is a `POST` route, the parameters are :
 
 If you want to check the data before saving, it is possible with preHook before saving the configuration in Aquila.
 
-When a configuration is saved, an event is emmitted. We can catch this event to check the config before saving.
+When a configuration is saved, an event is emitted. You can catch this event to check the config before saving.
 
-The event'name is `changePluginConfig_ThePluginName`. So we need to catch `changePluginConfig_YourPluginName`.
+The event's name is `changePluginConfig_ThePluginName`. So you need to catch `changePluginConfig_YourPluginName`.
 > With `ThePluginName` => the name of the plugin being saved
 >
 > With `YourPluginName` => the name of your plugin

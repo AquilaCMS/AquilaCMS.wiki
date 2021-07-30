@@ -33,10 +33,11 @@
   * [Useful things](./Plugin-useful#top)
   * [Create a Modal](./Plugin-Modal#top)
   * [Create a ShortCode](./Plugin-ShortCode#top)
-  * [Create / delete admin rights](./Plugin-adminRights#top)
+  * [Create and delete admin rights](./Plugin-adminRights#top)
   * [Save data](./Plugin-Save#top)
   * [Create a mailType](./Plugin-MailType#top)
   * [Create a cron](./Plugin-cron#top)
+  * [Use MongoDB](./Plugin-Use-Mongo#top)
 
 * Hook
   * Admin Hook

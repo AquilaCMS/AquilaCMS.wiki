@@ -4,7 +4,7 @@
 
 ## Backoffice Toast
 
-In the front if you wan tto create Toast, you can use `toastService` :
+In the front, if you want to create Toast, you can use `toastService` :
 
 - To use `toastService`, you need to add the injection in the controller :
 
@@ -18,15 +18,15 @@ BaseControllers.controller('BasePluginController', ['$scope', '$location', '$q',
 
 > Legend :
 >
-> - Note that you need to put the word `toastService` twice to avoid mistake during minification
+> - Note that you need to put the word `toastService` twice to avoid mistakes during minification
 
-- ``toastService.toast`` display a pop-up with a background color which depends on the first argument (red if it's `danger` and green if it's `success`)
+- ``toastService.toast`` displays a pop-up with a background color which depends on the first argument (red if it's `danger` and green if it's `success`)
 
 ---
 
 ## Front Toast
 
-In the front if you wan tto create Toast, you can use `NSToast` :
+In the front if you want to create Toast, you can use `NSToast` :
 
 - To use `NSToast`, you need to import it form `aqlrc` :
 
@@ -34,21 +34,21 @@ In the front if you wan tto create Toast, you can use `NSToast` :
 import {NSToast, getAPIUrl} from 'aqlrc';
 ```
 
-- To use it in a function, you can just do :
+- To use it in a function, you can just use :
 
 ```javascript
 NSToast.error('An error toast here');
 ```
 
-- `NSToast.success` display a pop-up with a `green` background color
+- `NSToast.success` displays a pop-up with a `green` background color
 
-- `NSToast.error` display a pop-up with a `red` background color
+- `NSToast.error` displays a pop-up with a `red` background color
 
 ---
 
 ## Script to use during development
 
-Here is a little bach script to use during development, it copy files form AquilaCMS to your modules
+Here is a little bash script to use during development, it copies files from AquilaCMS to your modules
 
 ```sh
 moduleNames=(

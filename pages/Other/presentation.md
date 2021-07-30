@@ -97,10 +97,9 @@ Also check-out some tutorials on :
 - [Our dedicated page](https://www.aquila-cms.com/resources-documentation)
 - [Our youtube channel](https://www.youtube.com/channel/UCaPllnLkB6V6Jj89i40CrgQ)
 
-
 ### Contribute
 
-If you want to contribute, you will need to install husky or else you won't be able to commit new feature
+If you want to contribute, you will need to install husky or else you won't be able to commit new features
 
 ```sh
 yarn husky:install

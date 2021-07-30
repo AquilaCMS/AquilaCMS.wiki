@@ -4,12 +4,12 @@
 
 Cypress is a end to end Framework.
 
-Cypress can tests any website with an instruction file.
-If there a many instructions files in a folder, Cypress can test them all.
+Cypress can test any website with an instruction file.
+If there are multiple instruction files in a folder, Cypress can test them all.
 
 ## The config file : `cypress.json`
 
-`cypress.json` is the config file of Cypress. Let'see two options
+`cypress.json` is the config file of Cypress. Let's see the two options
 
 ```json
 {
@@ -18,14 +18,14 @@ If there a many instructions files in a folder, Cypress can test them all.
 }
 ```
 
-> Lengend :
+> Legend :
 >
-> - `baseUrl` is the website that Cypress test
-> - `integrationFolder` is the folder where Cypress checks for instructions files
+> - `baseUrl` is the website that Cypress runs the tests on
+> - `integrationFolder` is the folder where Cypress checks for instruction files
 
 ## Instructions
 
-All Cypress commands starts with `cy.`
+All Cypress commands start with `cy.`
 
 ## Basics Instructions
 
@@ -38,14 +38,14 @@ cy.get('div > button').click({ force: true });
 > Lengend :
 >
 > - The argument of the `cy.get()` function is a selector exactly like `document.querySelectorAll()` or [CSS Selector](https://www.w3schools.com/cssref/css_selectors.asp)
-> - The child function `.click()` mean to click on the element
-> - The argument of `.click()` is an object `{ force: true }`, it's indicate to click whatever there is an element over the selected element (it's very useful)
+> - The child function `.click()` allows it to click on an element
+> - The argument of `.click()` is an object `{ force: true }`, it indicates the function to click whatever is on top of the selected element (it's very useful)
 
 You can also check the docs [here](https://docs.cypress.io/)
 
 ### Customs function
 
-In Cypress we can create custom function like this :
+In Cypress, we can create custom function like this :
 
 ```javascript
 Cypress.Commands.add("clickButton", (label) => {
@@ -59,13 +59,13 @@ And use it like this :
 cy.clickButton(label);
 ```
 
-If you want to create a separate file with all your function, you can do it and then import the file with
+If you want to create a separate file with all of your functions, do it and then import the file with :
 
 ```javascript
 import nameOfFile.js
 ```
 
-But there is an other solution to do that : use the `cypress.json` file with this options :
+But there is another solution for that : use the `cypress.json` file with these options :
 
 ```json
 {
@@ -75,7 +75,7 @@ But there is an other solution to do that : use the `cypress.json` file with thi
 
 ## Use Cypress
 
-Add to the package.json :
+Add the following to `package.json` :
 
 ```json
 {
@@ -86,13 +86,13 @@ Add to the package.json :
 }
 ```
 
-After that, just do
+After that, execute the following code :
 
 ```sh
 npm run start
 ```
 
-To run all tests, just run
+To run every test, just use :
 
 ```sh
 npm run cy:run
@@ -113,5 +113,5 @@ npm run --silent cy:run -- --spec "tests/folderOfTestsScripts/commands.js"
 
 > Legend :
 >
-> - Note with `--silent` we don't have error msg from `npm`
+> - Note with `--silent`, there are no error messages from `npm`
 > - Note the `\` on Windows !

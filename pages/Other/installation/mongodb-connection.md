@@ -8,7 +8,7 @@ To connect your AquilaCMS website to a Mongo database, you can :
 
 You just need to install [MongoDB](https://www.mongodb.com/try/download), and run it
 
-Then when you install AquilaCMS, you can use this connection string : `mongodb://localhost:27017/NAME_OF_DATABASE`
+Then, when you install AquilaCMS, you can use this connection string : `mongodb://localhost:27017/NAME_OF_DATABASE`
 
 ## - Run a MongoDB image in Docker
 

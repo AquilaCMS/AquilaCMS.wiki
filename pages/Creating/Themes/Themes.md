@@ -2,9 +2,9 @@
 
 # Create a new theme
 
-To start a new theme, you will need to have routes ! In the `default_theme` there is a files named `routes.js`, this files creates all routes of the FrontEnd !
+To start a new theme, you will need to have routes ! In the `default_theme` folder, there is a file named `routes.js`, this file creates all routes of the FrontEnd !
 
-Each routes is declared with a line :
+Each route is declared with a line :
 
 ```js
 const nextRoutes = require('next-routes');
@@ -20,13 +20,13 @@ module.exports = routes;
 
 > Lengend :
 >
-> - as you can see, the pattern represent the URL of the browser, you can declare a pattern to math the URL
-> - in this example, we use the `lang` parameters to create a multilingual website
-> - the `page` attributes is the corresponding file for this pattern, in this example, the file `cart.js` will be used
+> - as you can see, the pattern represents the URL of the browser, you can declare a pattern to match the URL
+> - in this example, we use the `lang` parameter to create a multilingual website
+> - the `page` attribute is the corresponding file for this pattern, in this example, the file `cart.js` will be used
 
 ## Example
 
-Try to add this line in the `routes.js` file
+Try to add this line in the `routes.js` file :
 
 ```js
     .add({ name: 'test', pattern: '/:lang([a-z]{2})?/test', page: 'test' })
@@ -37,7 +37,7 @@ Try to add this line in the `routes.js` file
 > - ⚠️ you need to put this line before the line `staticI18n`
 > - the file `test.js` will be used !
 
-Then created the `test.js` file
+Then create the `test.js` file :
 
 ```js
 import React from 'react';
@@ -95,4 +95,4 @@ export default withI18next(['common'])(PageTest);
 >
 > - place this code in `default_theme/pages/test.js`
 
-Now, start Aquila and go to the page `/test`, you will see the text `Hey this is the test page !` ! It's working !
+Now, start Aquila and go to the page `/test`, you will see the text `Hey this is the test page !`. It's working !

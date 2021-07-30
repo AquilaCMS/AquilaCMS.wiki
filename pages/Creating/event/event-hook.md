@@ -2,7 +2,7 @@
 
 ## I. Get events and Hooks in Aquila
 
-In Aquila there is two type of possible event :
+In Aquila there are two types of possible events :
 
 - AquilaEvent
 - Load of a module function
@@ -11,7 +11,7 @@ In Aquila there is two type of possible event :
 
 ### Catch an event
 
-Some events are emitted in Schema, you can search them with `aquilaEvents.emit`
+Some events are emitted in Schema, you can search for them with `aquilaEvents.emit`
 
 ```js
 const aquilaEvents   = require('/utils/aquilaEvents'); // change to correct link
@@ -32,7 +32,7 @@ aquilaEvents.emit('myNewSuperEvent', dataToGive);
 
 ### I.2 Load of a module function
 
-If you want to add a function which will be use at some point in Aquila, you can use the `global.moduleExtend` object
+If you want to add a function which will be used at some point in Aquila, you can use the `global.moduleExtend` object
 
 To do this, in your `init.js` :
 
@@ -63,5 +63,5 @@ await utilsModules.modulesLoadFunctions('functionNameIChoose', {params}, () => {
 > Legend :
 >
 > - `modulesLoadFunctions` comportement is simple :
->   - if there is a function in `global.moduleExtend.functionNameIChoose.function`
->   - if there isn't a function in `global.moduleExtend.functionNameIChoose.function`, that will activate the callBack (the third parameter), if there is one
+>   - If there is a function in `global.moduleExtend.functionNameIChoose.function`
+>   - If there isn't a function in `global.moduleExtend.functionNameIChoose.function`, the callBack (the third parameter) will be activated (if it exists)

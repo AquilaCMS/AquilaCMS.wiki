@@ -1,24 +1,24 @@
 # <h1 style="font-size:50px">Architecture</h1>
 
-Aquila CMS use MondoDB and [Node.js](https://nodejs.org/en/)
+Aquila CMS uses MondoDB and [Node.js](https://nodejs.org/en/)
 
-Aquila use is divided in three major part :
-the front end, the backoffice, and the API.
+Aquila is divided in three major parts :
+the front end, the backOffice, and the API.
 
-- The front end is what the client see
-- The backOffice is where you can change things
-- the API is used by the front and the backoffice
+- The front end is what the user sees
+- The backoffice is where you can change how the website functions and what users will see on the front end
+- The API is used by both the front and the backoffice
 
-The Front end is in the directory `AquilaCMS/themes/`, in this directory, you can place the theme taht you want to use
+The Front end is in the directory `AquilaCMS/themes/`. In this directory, you can place any theme that you want to use
 
 The backOffice is in the directory `AquilaCMS/backoffice/`
 
-Finally, the API is made in two part :
+Lastly, the API is composed of two parts :
 
 - the directory `AquilaCMS/routes/`
 - the directory `AquilaCMS/services/`
 
-Here is a diagram which represent Aquila :
+Here is a diagram that represents Aquila :
 
 ```text
 AquilaCMS

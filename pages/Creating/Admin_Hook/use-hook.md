@@ -2,11 +2,11 @@
 
 ## I. Use a Hook
 
-If you have created your hook and you want to use it, or you just want to reuse an hook, here is the tutorial.
+If you have created your hook and you want to use it, or you just want to reuse a hook, please follow this tutorial.
 
 ### I.1 Use the hook for mutiple value
 
-A `ng-repeat` is used in the HTML, so we just need to add a value to the variable which is used in the loop.
+The `ng-repeat` directive is used in the HTML, so you just need to add a value to the variable which is used in the loop.
 
 ```javascript
 ProductControllers.controller("nsProductGeneral", [
@@ -20,6 +20,6 @@ ProductControllers.controller("nsProductGeneral", [
 
 > Legend :
 >
-> - We just made a array with two values : the old `ClientsFields` and the new `TheSecondInjection`
-> - note two injections : `ClientsFields` and  `TheSecondInjection`, the injection is done twice
-> - note that you need to done the edit of `service` of the page just like above
+> - You just made a array with two values : the old `ClientsFields` and the new `TheSecondInjection`
+> - Note two injections : `ClientsFields` and  `TheSecondInjection`, the injection is done twice
+> - Note that you need to confirm the edit of `service` of the page just like above
