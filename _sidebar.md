@@ -37,7 +37,7 @@
   * [Save data](./Plugin-Save#top)
   * [Create a mailType](./Plugin-MailType#top)
   * [Create a cron](./Plugin-cron#top)
-  * [Use MongoDB](./Plugin-Use-Mongo#top)
+  * [Use Mongoose](./Plugin-Use-Mongoose#top)
 
 * Hook
   * Admin Hook

@@ -1,6 +1,6 @@
 # <h1 id="top" style="font-size:50px">Plugin Creation</h1>
 
-## Use Mongo
+## Use Mongoose
 
 In your plugin, you may want to save more informations !
 
