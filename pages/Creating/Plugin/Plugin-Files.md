@@ -101,4 +101,5 @@ Raw example :
 > - The `pluginDependencies` specifies a list of plugin names that are mandatory for this plugin to operate
 > - The `cronNames` specifies a list of all cron names
 > - The `component_template_front` specifies the name to be used in pages or in CMS blocks
-> - The `type` specifies to which type of hooks in the theme the module will auto attach
+> - The `type` specifies to which type of hooks in the theme the module will auto attach (String, only ifnyou hacve 1 front component, ex: "validate-cart-btn")
+> - The `types` specifies for each component its type of hook in the theme where it will auto attach (array, for multiple front component, ex: [{component: "ModulePayment.js", type: "payment-method"}, {component: "ModuleValidateCartButton.js", type: "validate-cart-btn"}])
