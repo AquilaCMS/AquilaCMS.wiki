@@ -20,8 +20,8 @@
 
 * Creating
   * Creating Themes
-    * [Creating Themes](./Themes)
-    * [Generate demo data](./Themes-newDemoData)
+    * [Creating Themes](./Themes#top)
+    * [Generate demo data](./Themes-newDemoData#top)
 
 * Images
   * [Creating image](./createImage#top)

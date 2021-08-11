@@ -24,6 +24,8 @@ Firstly, go to `info.json` and add a line in `info` object :
 > - `baseMail2` is the code of the second mailType you want to create (if needed)
 > - You can add another mailType by adding another code like we did for `baseMail2`
 
+This new property `mailTypeCode` will be used at the unint of the plugin, all `mailTypeCode` will be deleted from the database.
+
 After doing that, we need to edit the `initAfter.js` file.
 At the top of this file, we need to add these two lines :
 
