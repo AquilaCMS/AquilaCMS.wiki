@@ -11,6 +11,7 @@
 
 * Get started
   * [Configuration](./Configuration)
+  * [Development Mode](./development-mode)
 
 * Core reference
   * [Architecture](./Architecture)

@@ -34,7 +34,8 @@ Edit the *`AquilaCMS/config/env.json`* file :
         "devMode": {                                        // Activate the devMode
             "mailTo": "aDevelopmentEmail@domain.com",
             "compile": true,
-            "active": true
+            "active": true,
+            "wkhtmltopdf_debug": true                       // Activate log of wkhtmltoPDF
         }
     }
 }
@@ -77,13 +78,12 @@ Edit the *`AquilaCMS/config/env.json`* file :
 > > - `"mailTo"` the email where all the mails will be sent
 > > - `"compile"` a boolean to indicate if you want to compile the front
 > > - `"active"` activate or deactivate the devMode option
-
-
-
+> > - `"wkhtmltopdf_debug"` activate log of wkhtmltoPDF
 
 ## Environment variables
 
 You can define two environment variables inside AquilaCMS.
+
 - NODE_ENV : you should only limit values to 'production', 'development' or 'test' ([See 'Non standard node env'](https://github.com/vercel/next.js/blob/canary/errors/non-standard-node-env.md))
 - AQUILA_ENV : define the environment values in config/env.json to be loaded
 
@@ -91,12 +91,14 @@ To setup these variables, you can either set them directly inside your terminal,
 By default, we assume the NODE_ENV to be production and the AQUILA_ENV to be aquila.
 
 For linux users :
+
 ```sh
 export NODE_ENV="production"
 export AQUILA_ENV="aquila"
 ```
 
 For Windows users :
+
 ```sh
 set NODE_ENV="production"
 set AQUILA_ENV="aquila"
