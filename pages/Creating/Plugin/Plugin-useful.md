@@ -38,11 +38,14 @@ import {NSToast, getAPIUrl} from 'aqlrc';
 
 ```javascript
 NSToast.error('An error toast here');
+NSToast.error('assetname:translatename'); // Use translation with assets
 ```
 
 - `NSToast.success` displays a pop-up with a `green` background color
 
 - `NSToast.error` displays a pop-up with a `red` background color
+
+- `assetname:translatename` : `assetname` is a json file in `/assets/i18n/:lang/` and `translatename` is the key of translation. Don't forget to add the new asset in the namespaces array in `/lib/loadAssets.js`.
 
 ---
 
