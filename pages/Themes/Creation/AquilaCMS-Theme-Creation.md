@@ -1,4 +1,4 @@
-<h1 id="top" style="font-size:50px">Theme Creation</h1>
+<h1 id="top" style="font-size:50px">AquilaCMS Theme Creation (with Next.js)</h1>
 
 # Create a new theme
 
