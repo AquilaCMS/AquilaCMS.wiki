@@ -7,7 +7,6 @@
 * Installation
   * [Installation](./installation)
   * [MongoDB connection](./mongodb-connection)
-  * [Theme Build](./theme-build)
 
 * Get started
   * [Configuration](./Configuration)
@@ -19,10 +18,15 @@
 
 * [API Reference](./API)
 
-* Creating
-  * Creating Themes
-    * [Creating Themes](./Themes#top)
-    * [Generate demo data](./Themes-newDemoData#top)
+* Themes
+  * [Introduction](./introduction#top)
+  * Creation
+    * [AquilaCMS Theme Creation](./AquilaCMS-Theme-Creation#top)
+    * [Static Theme Creation](./Static-Theme-Creation#top)
+    * [Demo Data](./Theme-newDemoData#top)
+  * Integration
+    * [AquilaCMS Theme Integration](./AquilaCMS-Theme-Integration#top)
+    * [Static Theme Integration](./Static-Theme-Integration#top)
 
 * Images
   * [Creating image](./createImage#top)
