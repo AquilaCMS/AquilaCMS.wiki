@@ -49,6 +49,10 @@
     * [Use Hook](./use-hook#top)
     * [Create Hook](./create-admin-hook#top)
     * [Available Hook](./available-hook#top)
+  * Admin Columns Hook
+    * [Use Hook](./use-hook#top)
+    * [Create Hook](./create-admin-hook#top)
+    * [Available Hook](./available-hook#top)
   * Front Hook
     * [Creating FrontEnd Hook](./available-front-hook#top)
     * [Available FrontEnd Hook](./create-front-hook#top)
