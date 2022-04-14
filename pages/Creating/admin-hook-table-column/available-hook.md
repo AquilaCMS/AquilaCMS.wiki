@@ -25,6 +25,15 @@ OrderServices.service("OrderColumns", function ()
 });
 ``` 
 
+- `AquilaCMS/backoffice/app/product/product.services.js`
+
+```javascript
+
+ProductServices.service("ProductColumns", function () {
+    return [ ... ];
+});
+``` 
+
 - `AquilaCMS/backoffice/js/services.js`
 
 ```javascript
