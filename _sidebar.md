@@ -45,6 +45,8 @@
   * [Use Mongoose](./Plugin-Use-Mongoose#top)
 
 * Hook
+  * Hook
+    * [Create Hook](./create-hook#top)
   * Admin Hook
     * [Use Hook](./use-hook#top)
     * [Create Hook](./create-admin-hook#top)
