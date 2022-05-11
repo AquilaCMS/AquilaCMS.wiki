@@ -46,7 +46,9 @@
 
 * Hook
   * Hook
-    * [Create Hook](./create-hook#top)
+    * [Create Hook](Creating/Hook/create-hook#top)
+    * [Use Hook](Creating/Hook/use-hook#top)
+    * [Available Hook](Creating/Hook/available-hook#top)
   * Admin Hook
     * [Use Hook](./use-hook#top)
     * [Create Hook](./create-admin-hook#top)

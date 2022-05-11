@@ -52,20 +52,22 @@ OrderControllers.controller("OrderListCtrl", [
 You have now added an element to the scope. So, you need to use it in the HTML code of the page:
 
 - Add column header:
+
 ```HTML
 <th style="text-align: center" ng-repeat="column in columns" bind-html-compile="column.header.component_template"></th>
 ```
 
 - Add column header filter:
+
 ```HTML
 <th style="text-align: center" ng-repeat="column in columns" bind-html-compile="column.inter.component_template"></th>
 ```
 
 - Add column value:
+
 ```HTML
 <td ng-repeat="column in columns" bind-html-compile="column.cell.component_template"></td>
-``` 
-
+```
 
 > Legend :
 >
