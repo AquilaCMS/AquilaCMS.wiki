@@ -1,4 +1,4 @@
-# [![Aquila](../../pics/logo2.png)](https://www.aquila-cms.com/)
+# [![Aquila](https://www.aquila-cms.com/images/medias/50x50-70/5eb883a6e88bcc4391038570/AquilaCMS.png)](https://www.aquila-cms.com/)
 
 * [Presentation](./presentation)
 
