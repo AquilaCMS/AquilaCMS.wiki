@@ -1,7 +1,7 @@
 ![AquilaCMS](https://www.aquila-cms.com/images/medias/1024x200-90/5eb883a6e88bcc4391038570/AquilaCMS.png)
 
 ![License Badge](https://img.shields.io/badge/license-OSL3.0-success.svg)
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/3ac2a8b4b7ac4b6880b49d544fdabfcd)](https://app.codacy.com/manual/AquilaCMS/AquilaCMS?utm_source=github.com&utm_medium=referral&utm_content=AquilaCMS/AquilaCMS&utm_campaign=Badge_Grade_Dashboard)
+[![Codacy Badge](https://camo.githubusercontent.com/0a4d6a8d4b258e61a25a8fb600f44e21eab9f17c63d6e94b38aa8c76dd3ab42a/68747470733a2f2f6170702e636f646163792e636f6d2f70726f6a6563742f62616467652f47726164652f6537313134323465613437343435313561333430633531376138333239646639)](https://app.codacy.com/gh/AquilaCMS/AquilaCMS/dashboard?utm_source=github.com&utm_medium=referral&utm_content=AquilaCMS/AquilaCMS&utm_campaign=Badge_Grade)
 [![Build Status](https://travis-ci.com/AquilaCMS/AquilaCMS.svg?branch=master)](https://travis-ci.com/AquilaCMS/AquilaCMS)
 
 # AquilaCMS
