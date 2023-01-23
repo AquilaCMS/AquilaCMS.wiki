@@ -32,7 +32,7 @@ aquilaEvents.emit('myNewSuperEvent', dataToGive);
 
 ### I.2 Load of a module function
 
-If you want to add a function which will be used at some point in Aquila, you can use the `global.moduleExtend` object
+If you want to add a function which will be used at some point in Aquila, you can use the `global.aquila.moduleExtend` object
 
 To do this, in your `init.js` :
 
@@ -40,7 +40,7 @@ To do this, in your `init.js` :
 const {info} = require('./info.json');
 
 module.exports = function () {
-    global.moduleExtend.functionNameIChoose = {
+    global.aquila.moduleExtend.functionNameIChoose = {
             module   : info.name,
             function : async (params) => {
                 // do your function
@@ -63,5 +63,5 @@ await utilsModules.modulesLoadFunctions('functionNameIChoose', {params}, () => {
 > Legend :
 >
 > - `modulesLoadFunctions` comportement is simple :
->   - If there is a function in `global.moduleExtend.functionNameIChoose.function`
->   - If there isn't a function in `global.moduleExtend.functionNameIChoose.function`, the callBack (the third parameter) will be activated (if it exists)
+>   - If there is a function in `global.aquila.moduleExtend.functionNameIChoose.function`
+>   - If there isn't a function in `global.aquila.moduleExtend.functionNameIChoose.function`, the callBack (the third parameter) will be activated (if it exists)
